@@ -9,7 +9,7 @@ using namespace std;
 // Blocks are stored in lexicographic key order.
 
 static const char* DB_PATH = "data.db";
-static const uint32_t MAGIC = 0x016DBPTu;
+static const uint32_t MAGIC = 0x016DB001u;
 
 struct BlockHdr {
     string key;
