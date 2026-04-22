@@ -1,0 +1,8 @@
+CMakeFiles/
+CMakeCache.txt
+build/
+.code-workspace
+*.swp
+*.swo
+*.tmp
+*.log
